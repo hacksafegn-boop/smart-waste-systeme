@@ -78,6 +78,6 @@ npm run preview
 
 ## 🏆 ANSUTEN 2025 — Guinée
 
-Développé par : **[Ton Nom]**
-École : **[Ton École]**
+Développé par : [ABDOULAYESANOUSYBALDE]
+École : [ESMT]
 Catégorie : Innovation numérique / Smart City
